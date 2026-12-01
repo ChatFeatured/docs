@@ -16,7 +16,7 @@ Open **Blog CMS**. Enter a **Blog Title** and a **Description** (shown in the bl
 
 The settings are split into tabs. Click **Save Changes** in the page header after editing any of them.
 
-* **General**: blog title, description, logo, favicon and footer text.
+* **General**: blog title, description, logo, favicon, footer text and your Google Analytics Measurement ID (see [Google Analytics](#google-analytics)).
 * **Theme & Layout**: visual style, hub layout, article layout, colors and font.
 * **Navigation**: a button linking to your main website, header links, and social profiles shown in the footer.
 * **Authors**: the author profiles you can assign to articles, and the meta description and introduction of your blog's `/authors` page.
@@ -91,6 +91,12 @@ The article goes live at `https://<your-domain>/<article-slug>` and shows up on 
 ## Verification files
 
 Search engines verify site ownership by fetching a file from the site root. On the **Verification** tab, drop in the file they gave you and the blog serves it at `https://<your-domain>/<file-name>`. The blog also serves `/sitemap.xml`, which you can submit in Google Search Console.
+
+## Google Analytics
+
+To see blog visits in Google Analytics 4, open the **General** tab, paste your Measurement ID (it looks like `G-AB12CD34EF`) into **Google Analytics Measurement ID** and click **Save Changes**. You'll find the ID in Google Analytics under **Admin**, **Data streams**, then your web stream.
+
+Use the same Measurement ID as your main website to report both to one property. Google Analytics treats `blog.example.com` and `example.com` as the same site, so a visitor who moves between them stays one session. Clear the field and save to turn tracking off.
 
 ## Troubleshooting
 

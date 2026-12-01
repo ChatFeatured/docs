@@ -12,7 +12,7 @@ The ChatFeatured WordPress plugin connects a WordPress site to your project. Onc
 
 * WordPress 6.0 or later and PHP 7.4 or later
 * An administrator account on the site
-* Plugin 2.6.0 or later (2.7.0 is the current version) for choosing the content type articles are published as, the editable slug, the SEO plugin fields, a changed slug or author reaching a post that's already published, and an article's live link updating the moment WordPress publishes it, including posts you publish yourself in WordPress. When a site runs an older one, its row in ChatFeatured says so.
+* Plugin 2.6.0 or later (2.7.1 is the current version) for choosing the content type articles are published as, the editable slug, the SEO plugin fields, a changed slug or author reaching a post that's already published, and an article's live link updating the moment WordPress publishes it, including posts you publish yourself in WordPress. When a site runs an older one, its row in ChatFeatured says so.
 
 ## Connect a site
 
