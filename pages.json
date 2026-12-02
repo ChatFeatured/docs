@@ -96,12 +96,6 @@
 		"description": "Track the work that comes out of ChatFeatured: article reviews, site audit fixes, product page fixes and agent opportunities"
 	},
 	{
-		"title": "ChatGPT Ads",
-		"path": "using-chatfeatured/chatgpt-ads.md",
-		"url": "https://docs.chatfeatured.com/using-chatfeatured/chatgpt-ads",
-		"description": "See which advertisers showed up in ChatGPT for your prompts, and run your own OpenAI Ads campaigns from ChatFeatured"
-	},
-	{
 		"title": "Index submissions",
 		"path": "index-submissions/index-submissions.md",
 		"url": "https://docs.chatfeatured.com/index-submissions/index-submissions",
@@ -250,12 +244,6 @@
 		"path": "integrations/custom-log-integration.md",
 		"url": "https://docs.chatfeatured.com/integrations/custom-log-integration",
 		"description": "Send request logs from any server, CDN or middleware to Agent Analytics over HTTP"
-	},
-	{
-		"title": "OpenAI Ads Manager",
-		"path": "integrations/openai-ads-manager.md",
-		"url": "https://docs.chatfeatured.com/integrations/openai-ads-manager",
-		"description": "Connect an OpenAI Ads account with an Advertiser API key to run ChatGPT ad campaigns, read performance and build creative from ChatFeatured"
 	},
 	{
 		"title": "REST API",

@@ -27,7 +27,6 @@ This repo is a markdown copy of [docs.chatfeatured.com](https://docs.chatfeature
 - [Site audit](using-chatfeatured/site-audit.md): Find the technical, content and AEO problems that keep AI answers from reaching, reading and quoting your pages
 - [Product page audit](using-chatfeatured/product-page-audit.md): Score a single product page on how well AI answers can read, trust and recommend it
 - [Tasks](using-chatfeatured/tasks.md): Track the work that comes out of ChatFeatured: article reviews, site audit fixes, product page fixes and agent opportunities
-- [ChatGPT Ads](using-chatfeatured/chatgpt-ads.md): See which advertisers showed up in ChatGPT for your prompts, and run your own OpenAI Ads campaigns from ChatFeatured
 
 ### Index submissions
 
@@ -62,7 +61,6 @@ This repo is a markdown copy of [docs.chatfeatured.com](https://docs.chatfeature
 - [AWS Data Firehose (CloudFront)](integrations/aws-data-firehose.md): Send AI crawler visits on a CloudFront distribution to Agent Analytics through Amazon Data Firehose
 - [Agent Analytics with Webflow](integrations/webflow-agent-analytics.md): Track AI crawler visits on a Webflow site by putting your own Cloudflare zone and Worker in front of it
 - [Custom log integration](integrations/custom-log-integration.md): Send request logs from any server, CDN or middleware to Agent Analytics over HTTP
-- [OpenAI Ads Manager](integrations/openai-ads-manager.md): Connect an OpenAI Ads account with an Advertiser API key to run ChatGPT ad campaigns, read performance and build creative from ChatFeatured
 - [REST API](integrations/rest-api.md): Export your prompts, AI responses and visibility history, manage articles and tracked content, and receive webhooks when articles change status
 - [AI agent (MCP)](integrations/mcp.md): Connect Claude, ChatGPT, Cursor and other MCP clients to ChatFeatured to read your analytics and manage content
 - [Webhooks](integrations/webhooks.md): Send a project's events to your own URL, such as an article being published or a site audit finishing, so your code can act on them as they happen

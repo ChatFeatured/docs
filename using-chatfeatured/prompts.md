@@ -16,13 +16,15 @@ Every tracked prompt runs on every engine your plan includes. You don't pick eng
 | Growth | ChatGPT, Perplexity, Google AI, Gemini, Bing Copilot Search | 250 |
 | Enterprise | ChatGPT, Perplexity, Google AI, Gemini, Bing Copilot Search | 1,000 by default, set by your contract |
 
-Claude, Grok and Muse are add-ons on Growth and Enterprise. See [Billing](../account/billing.md#model-add-ons).
+Claude, Grok and Muse are add-ons on Growth and Enterprise. See [Billing](../account/billing.md#model-add-ons). Agency workspaces add them [for one client at a time](../account/agency.md#adding-usage).
 
 A prompt uses one slot per country, so a prompt tracked in the US and Canada uses two. Paused prompts and suggestions use none. Slots are shared across every project in the workspace. The page header shows the count, for example "42 of 50 slots used". In a workspace with several projects, it shows the project's own slots and how many are left across the workspace, for example "28 used · 22 left". The **Usage** section in Billing shows how they split between projects.
 
 ## When prompts run
 
 Tracked prompts run once a day, starting at 00:15 UTC. A prompt also runs straight away when you track it, resume it from its row, or add a country to it, and the answers appear as each engine replies.
+
+An engine added on a weekly schedule, such as Claude for [one client in an agency workspace](../account/agency.md#for-one-client), runs once a week instead. Its latest answer counts on every day until the next one, so its figures don't go blank between runs.
 
 ## Add prompts
 

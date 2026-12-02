@@ -214,7 +214,7 @@ The response is a `data` array with the same fields as above, plus the `paginati
 
 These endpoints return the data behind your dashboard, so you can keep a copy or check our figures yourself. They need an active ChatFeatured plan; without one they return `403`.
 
-A **response** is one AI answer: one prompt asked on one platform in one country on one collection date. Each day, ChatFeatured asks every active prompt once on each platform you track, in each country set on the prompt. The prompt is asked exactly as written, in its own language, and the platform sees the request coming from that country. Claude and Grok are asked through their APIs, which have no location, so country doesn't change their answers. Muse is asked through its API too, but its web search is told the country.
+A **response** is one AI answer: one prompt asked on one platform in one country on one collection date. Each day, ChatFeatured asks every active prompt once on each platform you track, in each country set on the prompt. A platform tracked weekly is asked once a week. The prompt is asked exactly as written, in its own language, and the platform sees the request coming from that country. Claude and Grok are asked through their APIs, which have no location, so country doesn't change their answers. Muse is asked through its API too, but its web search is told the country.
 
 Dates are collection dates in `YYYY-MM-DD` form. Platform values are `chatgpt`, `perplexity`, `google-ai-mode`, `gemini`, `bing-copilot-search`, `grok`, `claude` and `muse`. `copilot` still returns Copilot's history, but Copilot is no longer tracked, so it has no answers after it was replaced by Bing Copilot Search. Countries are two-letter codes such as `DE`.
 
@@ -340,7 +340,7 @@ Fetches one response with its text, mentions and sources, paused prompts' respon
 GET /metrics/daily
 ```
 
-Visibility and share of voice for your project and its competitors, per collection date and platform, with the counts behind them. Add up the counts over any days or platforms and divide to get the dashboard's figure for that range.
+Visibility and share of voice for your project and its competitors, per collection date and platform, with the counts behind them. Add up the counts over any days or platforms and divide to get the dashboard's figure for that range. The exception is a platform tracked weekly: the dashboard counts its latest answer on every day until the next one, and here it counts only on the day it was asked, so a figure that mixes it with daily platforms can differ.
 
 | Parameter | Type | Description |
 | - | - | - |

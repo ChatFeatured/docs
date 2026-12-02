@@ -114,10 +114,6 @@ Build your own workflows or connect an AI assistant.
 >
 > Let Claude, ChatGPT or Cursor work with your project data directly, across every project you can access.
 
-## Connected elsewhere
-
-[OpenAI Ads Manager](./openai-ads-manager.md) isn't on the Integrations page. The workspace Owner connects it from **Ads → Settings**, which only the Owner sees.
-
 
 This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.
 

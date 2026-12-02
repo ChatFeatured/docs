@@ -18,7 +18,7 @@ ChatFeatured tracks eight AI engines: ChatGPT, Perplexity, Google AI, Gemini, Co
 
 ## Prompts
 
-A **prompt** is a question a buyer might ask an AI engine. ChatFeatured runs each active prompt once a day on every engine your plan includes, in every country you've set for it. Paused prompts stop running, keep their history, and don't count toward your limit.
+A **prompt** is a question a buyer might ask an AI engine. ChatFeatured runs each active prompt once a day on every engine your plan includes, in every country you've set for it. An engine added on a weekly schedule runs once a week. Paused prompts stop running, keep their history, and don't count toward your limit.
 
 A **tracked prompt** is one active prompt in one country. A prompt tracked in the US and the UK counts as two. See [Prompts](../using-chatfeatured/prompts.md).
 

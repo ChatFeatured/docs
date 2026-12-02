@@ -20,7 +20,7 @@ ChatFeatured sets up agency workspaces; you can't switch one on yourself. Choose
 | See the Agency section | Yes | Yes | If granted | No |
 | Create, share and delete reports, set up the audit form | Yes | Yes | If granted | No |
 | Agency branding and report domain | Yes | Yes | No | No |
-| Buy capacity | Yes | No | No | No |
+| Add usage | Yes | No | No | No |
 
 Owners can give a Member access to the agency dashboard with [custom permissions](./team-management.md#custom-permissions).
 
@@ -33,6 +33,8 @@ Each client project has a tile with its Visibility, prompt usage, Agent Analytic
 ### Per-project prompt limits
 
 To stop one client using more than its share of tracked prompts, click **Set limit** on its tile, enter a number and click **Save**. Prompts it doesn't use stay available to your other projects. **Remove limit** takes the cap off.
+
+If you've [added a platform](#adding-usage) for that client, its limit also sets the platform's price. **Save** becomes **Review charges**, the limit can't go below the prompts the client uses, and it can't be removed until the platform is.
 
 ## AEO reports
 
@@ -93,11 +95,36 @@ To share reports from your own domain, like `reports.youragency.com`:
 
 If the status shows **Needs attention**, check the record matches exactly, then check again. The audit form is served from your report domain too.
 
-## Adding capacity
+## Adding usage
 
-An Owner can raise the workspace's allowances from **Settings** > **Billing** > **Add capacity**. Capacity comes in packages of 50 tracked prompts, 5 AI articles or 100 monthly page audits, each with its monthly price shown. Click **Add**, choose how many packages, and click **Add capacity**. The new limit applies straight away, and you're charged the prorated difference today.
+Anyone who manages billing can add usage from the **Add usage** button, under the allowances on the agency dashboard or in **Settings** > **Billing** > **Usage**. Client usage is added from the agency dashboard.
 
-Adding capacity isn't available during a trial, while a payment is failing, or on plans with a negotiated rate. To lower a limit, contact us.
+Nothing is charged until you've seen what you'll pay today and your new monthly total. Today's charge covers the rest of your billing period. If the card is declined, nothing changes.
+
+### Shared by every client
+
+Packages of 50 tracked prompts, 5 AI articles or 100 monthly page audits. Click **Add**, choose how many, click **Review charges**, and click **Pay**. The new limit applies straight away and is billed every month.
+
+### For one client
+
+Choose the client, then:
+
+* **Add prompts** buys packages of 50. They go into the shared allowance, and the client's limit, if it has one, rises by the same amount. To give a client prompts you already have, change its [limit](#per-project-prompt-limits) instead.
+* **Add platform** tracks the client on Claude, Grok or Muse, daily or weekly. It's billed for every prompt in the client's limit, used or not. If the client has no limit, you set one here.
+
+A new platform starts running straight away. After that, a daily one joins each daily run, and a weekly one runs on the same day each week.
+
+### Changing a client's platforms
+
+Once a client has an added platform, its icon appears on the client's row. Click it to add another or to remove it.
+
+* **Remove:** the platform keeps tracking until the end of the period you've paid for, with no credit. You can add it again after that.
+* **Raise the client's limit:** you pay the difference for the rest of the period.
+* **Lower the client's limit:** the limit drops now, and your bill drops at the next renewal.
+
+### When you can't add usage
+
+Adding usage isn't available during a trial, while a payment is failing, or if our team manages your plan's billing. Some plans with a negotiated rate can add platforms but need us to change their shared allowances. Contact us for those, and to lower a shared allowance.
 
 
 This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

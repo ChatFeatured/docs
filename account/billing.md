@@ -34,7 +34,7 @@ Articles, image generations and audits reset on the date your subscription renew
 
 ## The free trial
 
-Starter and Growth start with a 7-day free trial. You enter a card at checkout, and nothing is charged until the trial ends. During the trial you can generate up to 5 AI articles; every other limit is the plan's full allowance. **Upgrade for full access** ends the trial early and charges the plan price right away.
+Starter and Growth start with a 7-day free trial. You enter a card at checkout, and nothing is charged until the trial ends. During the trial you can generate up to 5 AI articles; every other limit is the plan's full allowance. **Upgrade for full access** ends the trial early. It shows what you'll pay today and each month, and charges nothing until you confirm.
 
 When the trial ends, your card is charged and the subscription renews monthly from that date. The trial is once per workspace.
 
@@ -42,7 +42,7 @@ When the trial ends, your card is charged and the subscription renews monthly fr
 
 Claude, Grok and Muse (Meta's model) can be added to a Growth or Enterprise workspace. An add-on tracks every project in the workspace on that engine. The **Model Add-ons** card on the Billing page shows the price.
 
-To add one, click **Contact Sales** next to it, and our team turns it on. To remove an active add-on, click **Remove**. Tracking on that engine stops, and you get a prorated credit for the rest of the cycle.
+To add one, click **Contact Sales** next to it, and our team turns it on. Agency workspaces add these engines [for one client at a time](./agency.md#adding-usage) instead. To remove an active add-on, click **Remove**. Tracking on that engine stops, and you get a prorated credit for the rest of the cycle.
 
 ## Start a plan
 
@@ -52,8 +52,8 @@ If your workspace has no plan, the Billing page shows **Starter ($150/mo)** and 
 
 Plan changes take effect immediately and are prorated.
 
-* **Upgrade:** click **Upgrade to Growth (\$500/mo)**, check the amount charged now, and click **Confirm upgrade**.
-* **Downgrade:** open **Change plan** and choose **Switch to Starter (\$150/mo)**. Unused time on Growth is credited toward your next invoice.
+* **Upgrade:** click **Upgrade to Growth (\$500/mo)**, check what you'll pay today and each month, and click **Pay**.
+* **Downgrade:** open **Change plan** and choose **Switch to Starter (\$150/mo)**, check the new monthly total, and click **Confirm downgrade**. Unused time on Growth is credited toward your next invoice.
 
 To downgrade, the workspace has to fit Starter first: no Claude, Grok or Muse add-ons, 1 active project and at most 50 tracked prompts. The menu tells you what to change.
 
@@ -74,7 +74,7 @@ If a renewal payment fails, the plan shows "Payment failed". You keep full acces
 
 ## Plans managed by our team
 
-If ChatFeatured set up your plan, such as an Enterprise deal, the Billing page says "Your plan is managed by the ChatFeatured team." Email [support@chatfeatured.com](mailto:support@chatfeatured.com) to change it. Agency workspaces can [add capacity](./agency.md#adding-capacity) themselves.
+If ChatFeatured set up your plan, such as an Enterprise deal, the Billing page says "Your plan is managed by the ChatFeatured team." Email [support@chatfeatured.com](mailto:support@chatfeatured.com) to change it. Agency workspaces can [add usage](./agency.md#adding-usage) themselves.
 
 
 This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

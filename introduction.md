@@ -39,7 +39,6 @@ See [Billing and plans](./account/billing.md) for prices and limits.
 * **Website**: [Website Analytics](./using-chatfeatured/website-analytics.md), [Agent Analytics](./using-chatfeatured/agent-analytics.md) (AI crawler visits), [Site Audit](./using-chatfeatured/site-audit.md), [Index Submissions](./index-submissions/index-submissions.md) and [Product Page Audit](./using-chatfeatured/product-page-audit.md).
 * **Content Hub**: [articles and the Content Calendar](./using-chatfeatured/articles.md), the [writing guidelines](./using-chatfeatured/articles.md#writing-guidelines) and [research rules](./using-chatfeatured/articles.md#research) every article follows, and the [Blog CMS](./integrations/blog-cms.md), a blog ChatFeatured hosts for you.
 * **Brand**: your [Brand Book](./using-chatfeatured/brand-book.md), [Knowledge Base](./using-chatfeatured/knowledge-base.md) and [Competitors](./using-chatfeatured/competitors.md).
-* **Ads**: ChatGPT ads. See [ChatGPT Ads](./using-chatfeatured/chatgpt-ads.md).
 * **Automations**: agent work that runs on a schedule. See [Automations](./using-chatfeatured/automations.md).
 * **Tasks**: the to-do list for your team and the agent. See [Tasks](./using-chatfeatured/tasks.md).
 * **Integrations**: publishing to your CMS, website analytics, AI crawler logs, the API and MCP. See [Integrations](./integrations/overview.md).
