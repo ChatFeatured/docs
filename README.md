@@ -51,7 +51,7 @@ This repo is a markdown copy of [docs.chatfeatured.com](https://docs.chatfeature
 - [Git-based CMS integration](integrations/git-based-cms.md): Publish ChatFeatured articles as Markdown files committed to your site's GitHub repository
 - [ChatFeatured Blog CMS](integrations/blog-cms.md): Host a blog on your own subdomain, served by ChatFeatured, and publish articles to it without a separate CMS
 - [Google Analytics](integrations/google-analytics.md): Connect a Google Analytics 4 property to see how much traffic AI assistants send to your site, which pages they land on, and what converts
-- [Google Search Console](integrations/google-search-console.md): Connect Google Search Console to see Google Search clicks and queries, submit sitemaps, and check whether a URL is indexed
+- [Google Search Console](integrations/google-search-console.md): Connect Google Search Console to see Google Search clicks and queries, import your AI Overviews and AI Mode numbers, submit sitemaps, and check whether a URL is indexed
 - [Bing Webmaster Tools](integrations/bing-webmaster-tools.md): Bring Bing search performance and Bing AI citations into ChatFeatured
 - [Plausible Analytics](integrations/plausible.md): Connect Plausible Cloud to see website traffic, goal conversions and AI referrals in ChatFeatured
 - [Fathom Analytics](integrations/fathom.md): Connect Fathom Analytics to see website traffic, event conversions and AI referrals in ChatFeatured

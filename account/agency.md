@@ -97,7 +97,7 @@ If the status shows **Needs attention**, check the record matches exactly, then 
 
 ## Adding usage
 
-Anyone who manages billing can add usage from the **Add usage** button, under the allowances on the agency dashboard or in **Settings** > **Billing** > **Usage**. Client usage is added from the agency dashboard.
+Anyone who manages billing can add usage from the **Add usage** button, above the allowances on the agency dashboard or in **Settings** > **Billing** > **Usage**. Client usage is added from the agency dashboard.
 
 Nothing is charged until you've seen what you'll pay today and your new monthly total. Today's charge covers the rest of your billing period. If the card is declined, nothing changes.
 

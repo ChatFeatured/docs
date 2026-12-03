@@ -33,7 +33,7 @@ It covers the same 7 AI engines as the rest of ChatFeatured. It can also read yo
 ## Chatting with the agent
 
 * Type `@` to attach Knowledge Base documents or folders. The agent reads those first.
-* Type `/` for **New chat** and **Clear chat**.
+* Type `/` to start a new chat or clear the current one.
 * For anything longer than 15,000 characters, upload it to the [Knowledge Base](../using-chatfeatured/knowledge-base.md) and `@` it instead.
 
 When a trend or ranking matters, the agent draws a chart in its reply. Ask it for a report, such as "a PDF report of our social citations this month for the client", and it writes one with headline numbers, tables, charts and next steps. Click **Download PDF** on the report and save it from your browser's print dialog. **History** at the top of the full page lists your recent conversations. Members see only their own conversations; Owners and Admins see every conversation in the project.

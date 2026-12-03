@@ -189,7 +189,7 @@
 		"title": "Google Search Console",
 		"path": "integrations/google-search-console.md",
 		"url": "https://docs.chatfeatured.com/integrations/google-search-console",
-		"description": "Connect Google Search Console to see Google Search clicks and queries, submit sitemaps, and check whether a URL is indexed."
+		"description": "Connect Google Search Console to see Google Search clicks and queries, import your AI Overviews and AI Mode numbers, submit sitemaps, and check whether a URL is indexed."
 	},
 	{
 		"title": "Bing Webmaster Tools",
