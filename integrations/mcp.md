@@ -177,6 +177,9 @@ Anything that uses a plan allowance says so and reports what's left in its resul
 | `get_article` | Reads an article's outline, its whole body, or one section as Markdown. |
 | `edit_article` | Edits an article body: find and replace, inserts, or whole sections. |
 | `publish_article` | Publishes to a connected integration, schedules a publish date, or records a page you published yourself. |
+| `get_performance_reports` | Agencies: lists a workspace's performance reports, or reads one with its summary and data. |
+| `create_performance_report` | Agencies: builds a performance report for a client project over a date range. |
+| `update_performance_report` | Agencies: edits a report's summary, or chooses which sections the client sees. |
 | `connect` | Gives you a link to open for a step that needs a person, such as a sign-in or checkout. |
 | `wait_for_job`, `get_job`, `cancel_job` | Follow or stop work that takes time, such as writing an article or running an audit. |
 | `describe_operation` | The full inputs and outputs of any operation the area tools list. |
@@ -206,7 +209,7 @@ Everything else is reached through a pair of tools per area: `<area>_read` and `
 | `web_analytics` | Google Analytics, Search Console, Bing Webmaster Tools, Plausible, Fathom and Databuddy. |
 | `social` | Social posts that AI answers cite. |
 | `ads` | ChatGPT ads. |
-| `reports` | AEO and performance reports for clients, with white labeling. Only listed when one of your workspaces has the agency product. |
+| `reports` | AEO and performance reports for clients, with white labeling. Only listed when one of your workspaces has the agency product. ChatGPT doesn't list it; use the performance report tools above there. |
 | `automations` | Automations, their runs, and agent memory. |
 | `webhooks` | Webhook endpoints, their deliveries, and the event log. |
 | `jobs` | Lists jobs (read only). |

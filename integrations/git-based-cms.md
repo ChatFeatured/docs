@@ -50,7 +50,7 @@ Optionally set up the two options below, then click **Connect repository**. Chat
 
 ### Publishing via pull request
 
-By default, ChatFeatured commits straight to your branch. Turn on **Publish via pull request** if the branch is protected or you want to review posts first. Each publish then opens a pull request from a `chatfeatured/...` branch, and the post goes live when you merge it.
+By default, ChatFeatured commits straight to your branch. Turn on **Publish via pull request** if the branch is protected or you want to review posts first. Each publish then opens a pull request from a `chatfeatured/...` branch with a `chatfeatured` label, and the post goes live when you merge it.
 
 ### Committing featured images
 
