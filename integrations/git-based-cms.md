@@ -60,11 +60,18 @@ With **Commit featured images** off, front matter points to the image where Chat
 
 Once you're connected, the **Front matter** card lists the keys each post gets. Article fields without a key there use the defaults below. To match your theme, click **Add field**, type the key, and pick the article field under **Value comes from**. Rename a key in its box, or remove it with the trash icon. Changes save as you make them.
 
+When you first connect, ChatFeatured reads a few posts from your content folder and sets up a field for each key they use: the article field it matches, a value that's the same on every post, or a choice set per article. It also sets the **URL pattern** when your posts' paths end in their file names and you left it blank. The card says how many fields it set up, so check them before you publish. A choice only lists the values found in those posts, so add any others in its **Choices** box.
+
+To do this again later, for example after adding posts, click **Read from your posts**, untick anything you don't want, and click **Add**.
+
 | Article field | Default key | Notes |
 | - | - | - |
 | Title | `title` | |
+| Slug | none | Only written when you set a key. |
+| Page path | none | The post's path from your **URL pattern**, such as `/my-post/`. Doesn't need the Site URL. Only written when you set a key. |
 | Date | `date` | The first publish date. It doesn't change when you publish again. |
 | Description | `description` | The meta description, or the excerpt if there's none |
+| Excerpt | none | The excerpt, or the meta description if there's none. Only written when you set a key. |
 | Featured image | `image` | |
 | Image alt text | none | Only written when you set a key. |
 | Tags | `tags` | From the publish dialog |
@@ -73,7 +80,19 @@ Once you're connected, the **Front matter** card lists the keys each post gets. 
 | Draft flag | none | Only written when you set a key. Needed for drafts. |
 | Last updated | none | The article's last edit. Only written when you set a key. |
 
-To add a key with the same value on every post, such as `_schema: default`, add a field, choose **Same value every time**, and type the value. `true`, `false` and numbers keep their type, and an empty value writes the key with nothing after it. Choose **Set per article** instead for a key you fill in on each article under **Additional Metadata**.
+To write an article field under more than one key, such as the title as both `title` and `heading`, add a field for each key and pick the same article field for both.
+
+To put keys inside another key, use a dot. Fields named `image.src` and `image.alt`, taking the featured image and its alt text, write:
+
+```yaml
+image:
+  src: "/blog/uploads/your-slug.jpg"
+  alt: "What the image shows"
+```
+
+A key can't hold a value and other keys at once, so point the featured image away from `image` before adding `image.alt`.
+
+To add a key with the same value on every post, such as `_schema: default`, add a field, choose **Same value every time**, and type the value. `true`, `false` and numbers keep their type, and an empty value writes the key with nothing after it. Choose **Set per article** instead for a key you fill in on each article under **Additional Metadata**. For a key that takes one value from a fixed list, such as a `topic`, set its type to **Choice** and type the choices separated by commas. Each article then picks one from a menu.
 
 A default file looks like this:
 

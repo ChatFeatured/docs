@@ -47,6 +47,7 @@ This repo is a markdown copy of [docs.chatfeatured.com](https://docs.chatfeature
 - [HubSpot integration](integrations/hubspot.md): Publish ChatFeatured articles to a blog hosted on HubSpot
 - [Sanity integration](integrations/sanity.md): Publish ChatFeatured articles into your Sanity dataset as drafts, published documents or scheduled posts
 - [Wix integration](integrations/wix.md): Publish ChatFeatured articles to your Wix blog as drafts, live posts or scheduled posts
+- [Duda integration](integrations/duda.md): Publish ChatFeatured articles to a Duda site's blog as drafts, live posts or scheduled posts
 - [Shopify integration](integrations/shopify.md): Publish ChatFeatured articles to your Shopify store's blog through a custom app you create
 - [Git-based CMS integration](integrations/git-based-cms.md): Publish ChatFeatured articles as Markdown files committed to your site's GitHub repository
 - [ChatFeatured Blog CMS](integrations/blog-cms.md): Host a blog on your own subdomain, served by ChatFeatured, and publish articles to it without a separate CMS

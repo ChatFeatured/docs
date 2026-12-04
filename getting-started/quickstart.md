@@ -58,7 +58,7 @@ Optional. Connect [Google Search Console](../integrations/google-search-console.
 
 **8. Finish**
 
-Pick Starter or Growth and click **Activate trial** to open checkout. A card is required, and you aren't charged until the 7-day trial ends. During the trial you can generate up to 5 AI articles; every other limit applies in full. See [The free trial](../account/billing.md#the-free-trial).
+Pick Starter or Growth and click **Activate trial** to open checkout. A card is required, and you aren't charged until the 7-day trial ends. During the trial you can generate up to 2 AI articles; every other limit applies in full. See [The free trial](../account/billing.md#the-free-trial).
 
 Not sure yet? Click **Get a walkthrough** under the plans to book a 30-minute call where we take you through your workspace first. No card is needed for the call, and you can still activate a trial afterwards.
 
@@ -76,7 +76,7 @@ Click **Set up your prompts**. ChatFeatured opens [Generate prompts](../using-ch
 
 **2. Connect your CMS**
 
-Click **Connect CMS** to connect the site you'll publish articles to: WordPress, Webflow, Ghost, HubSpot, Wix, Sanity, Framer, Shopify or a Git-based CMS. Or let ChatFeatured host the blog with the [Blog CMS](../integrations/blog-cms.md). See [Integrations](../integrations/overview.md).
+Click **Connect CMS** to connect the site you'll publish articles to: WordPress, Webflow, Ghost, HubSpot, Wix, Duda, Sanity, Framer, Shopify or a Git-based CMS. Or let ChatFeatured host the blog with the [Blog CMS](../integrations/blog-cms.md). See [Integrations](../integrations/overview.md).
 
 **3. Work with your agent**
 

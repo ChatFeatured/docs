@@ -30,6 +30,10 @@ Publish articles to your site. A project can have more than one publishing integ
 >
 > Publish articles to your Wix blog as drafts, live posts or scheduled posts.
 
+> [card] [Duda](./duda.md)
+>
+> Publish articles to a Duda site's blog as drafts, live posts or scheduled posts.
+
 > [card] [Sanity](./sanity.md)
 >
 > Publish articles into a Sanity dataset as drafts, live documents or scheduled posts.

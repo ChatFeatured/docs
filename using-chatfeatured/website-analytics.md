@@ -48,11 +48,11 @@ GA4, Plausible, Fathom and Databuddy measure traffic differently, so their numbe
 | Sessions | GA4 sessions | Visits | Visits | Visitors |
 | Conversions | GA4 key events | Configured goal completions | Completions of your Fathom events | Not available |
 | Revenue | GA4 total revenue | Revenue goals | Not available | Not available |
-| Freshness | Daily sync | Live, cached up to 5 minutes | Live, cached up to 30 minutes | Live, cached up to 5 minutes |
+| Freshness | Synced every 6 hours | Live, cached up to 5 minutes | Live, cached up to 30 minutes | Live, cached up to 5 minutes |
 
 In the Revenue card, **—** means no revenue total is available, not zero. For Plausible, follow **Check revenue tracking** under Revenue to set up revenue goals.
 
-GA4 syncs once a day and re-pulls the last few days, because GA4 data takes 24 to 48 hours to settle, so expect yesterday's numbers to move a little. **Sync now** on the Google Analytics integration page re-pulls the full 90 days.
+GA4 syncs every 6 hours and re-pulls the last few days, because GA4 data takes 24 to 48 hours to settle, so expect yesterday's numbers to move a little. **Sync now** on the Google Analytics integration page re-pulls the full 90 days.
 
 > [!NOTE]
 >

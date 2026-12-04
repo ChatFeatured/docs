@@ -162,6 +162,12 @@
 		"description": "Publish ChatFeatured articles to your Wix blog as drafts, live posts or scheduled posts."
 	},
 	{
+		"title": "Duda integration",
+		"path": "integrations/duda.md",
+		"url": "https://docs.chatfeatured.com/integrations/duda",
+		"description": "Publish ChatFeatured articles to a Duda site's blog as drafts, live posts or scheduled posts."
+	},
+	{
 		"title": "Shopify integration",
 		"path": "integrations/shopify.md",
 		"url": "https://docs.chatfeatured.com/integrations/shopify",

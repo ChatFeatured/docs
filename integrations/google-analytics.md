@@ -36,7 +36,11 @@ A session counts as AI traffic when its GA4 session source names an AI assistant
 
 ## Syncing
 
-Each connected property syncs once a day. **Sync now** re-imports the last 90 days, and **Report sync** shows when the last import completed. Website Analytics shows imported data, so it's as fresh as the last sync.
+Each connected property syncs every 6 hours. **Sync now** re-imports the last 90 days, and **Report sync** shows when the last import completed. Website Analytics shows imported data, so it's as fresh as the last sync.
+
+When you ask the AI agent about your traffic and the last sync is more than 3 hours old, it starts a sync and waits a few seconds for it. If the sync takes longer, the agent answers from the last sync and says newer data is on its way.
+
+For things ChatFeatured doesn't import, like page views or a page's referrers, the agent can query GA4 directly. Those queries use your property's GA4 API quota, which your other GA4 tools share, so the agent makes only a few per conversation and pauses them for an hour when your property's quota runs low.
 
 ## Change the property or disconnect
 

@@ -50,10 +50,12 @@ Each approved article uses one article credit from your monthly allowance:
 
 | Plan | Article credits per month |
 | - | - |
-| Trial | 5 |
-| Starter | 10 |
-| Growth | 40 |
+| Trial | 2 |
+| Starter | 4 |
+| Growth | 30 |
 | Enterprise | 200 by default |
+
+If you were on Starter or Growth before these allowances changed, you keep 10 or 40 credits a month. See [Billing](../account/billing.md#plans).
 
 The allowance resets with your billing cycle. If you approve more articles than you have credits left, nothing is approved and you see a message like "You can only generate 2 more article(s) this month, but tried to approve 4." When you're out, the **Approve** buttons are disabled. Archiving or deleting an article doesn't refund its credit, and a retry doesn't use another one.
 
@@ -99,7 +101,7 @@ Earlier generations stay in the panel's history. Pick one and click **Use as fea
 
 Articles in Draft, Review or Approved show a **Publish** button in the editor, and the article's menu in the Articles list has **Publish** and **Schedule** for each connected destination. With one CMS connected, publishing goes straight to it. With several, you pick one. With none, **Mark as Published** records the article as published without sending it anywhere.
 
-You can publish to [WordPress](../integrations/wordpress.md), [Webflow](../integrations/webflow.md), [Ghost](../integrations/ghost-integration.md), [HubSpot](../integrations/hubspot.md), [Wix](../integrations/wix.md), [Sanity](../integrations/sanity.md), [Framer](../integrations/framer-integration.md), [Shopify](../integrations/shopify.md), the [Git-based CMS](../integrations/git-based-cms.md), or the built-in [ChatFeatured CMS](../integrations/blog-cms.md). Each integration's page covers its field mapping.
+You can publish to [WordPress](../integrations/wordpress.md), [Webflow](../integrations/webflow.md), [Ghost](../integrations/ghost-integration.md), [HubSpot](../integrations/hubspot.md), [Wix](../integrations/wix.md), [Duda](../integrations/duda.md), [Sanity](../integrations/sanity.md), [Framer](../integrations/framer-integration.md), [Shopify](../integrations/shopify.md), the [Git-based CMS](../integrations/git-based-cms.md), or the built-in [ChatFeatured CMS](../integrations/blog-cms.md). Each integration's page covers its field mapping.
 
 Once an article is Published, the editor shows its live URL. Click it to edit **Live URLs**, one row per place the article is published, including cross-posts like LinkedIn. All of them count toward citation tracking. If you've set up [Index Submissions](../index-submissions/index-submissions.md), a newly published URL is submitted right away.
 

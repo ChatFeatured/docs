@@ -15,10 +15,12 @@ Billing is per workspace: one plan covers every project in it. You manage it und
 | Tracked prompts | 50 | 250 | 1,000 |
 | AI engines | ChatGPT, Perplexity, Google AI | Starter's three, plus Gemini and Bing Copilot Search | Same as Growth |
 | Claude, Grok and Muse add-ons | Not available | Available | Available |
-| AI articles per month | 10 | 40 | 200 |
+| AI articles per month | 4 | 30 | 200 |
 | Image generations per month | 20 | 50 | 100 |
-| Page audits per month | 200 | 1,000 | 4,000 |
+| Page audits per month | 100 | 1,000 | 4,000 |
 | Product page audits per month | 25 | 25 | 25 |
+
+If you were already on Starter or Growth before these limits changed, you keep the limits you had: 10 AI articles and 200 page audits a month on Starter, and 40 AI articles a month on Growth. Switching to the other plan gives you its current limits.
 
 Enterprise limits are set per deal. To talk about Enterprise, use **Contact us for Enterprise** on the Billing page (shown on Growth) or the pricing page. Team members cost nothing extra on any plan.
 
@@ -34,7 +36,7 @@ Articles, image generations and audits reset on the date your subscription renew
 
 ## The free trial
 
-Starter and Growth start with a 7-day free trial. You enter a card at checkout, and nothing is charged until the trial ends. During the trial you can generate up to 5 AI articles; every other limit is the plan's full allowance. **Upgrade for full access** ends the trial early. It shows what you'll pay today and each month, and charges nothing until you confirm.
+Starter and Growth start with a 7-day free trial. You enter a card at checkout, and nothing is charged until the trial ends. During the trial you can generate up to 2 AI articles; every other limit is the plan's full allowance. **Upgrade for full access** ends the trial early. It shows what you'll pay today and each month, and charges nothing until you confirm.
 
 When the trial ends, your card is charged and the subscription renews monthly from that date. The trial is once per workspace.
 
