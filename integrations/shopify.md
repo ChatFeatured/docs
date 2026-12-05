@@ -72,7 +72,8 @@ From the article editor, click **Publish** (or **Schedule**) and choose Shopify.
 | Author (dialog) | Author | Required by Shopify | Falls back to the default author, then the project name. |
 | Featured image | Featured image | Optional | |
 | Tags (dialog) | Tags | Optional | |
-| Meta description | Meta description | Optional | |
+| SEO title | Search engine listing: page title | Optional | Without one, Shopify uses the article title. |
+| Meta description | Search engine listing: meta description | Optional | |
 
 ## What happens when you publish, update, unpublish, schedule
 

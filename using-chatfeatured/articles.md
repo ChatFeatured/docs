@@ -61,7 +61,7 @@ The allowance resets with your billing cycle. If you approve more articles than 
 
 ## Edit an article
 
-Click an article to open the editor. While it's Draft or Review, you can edit the title, body, **Meta Description**, **SEO Title**, **Focus Keyphrase** and **Excerpt**. Changes save automatically. Written articles come with all four filled in, and publishing to WordPress sends the SEO fields to your SEO plugin.
+Click an article to open the editor. While it's Draft or Review, you can edit the title, body, **Meta Description**, **SEO Title**, **Focus Keyphrase** and **Excerpt**. Changes save automatically. Written articles come with all four filled in. Publishing to WordPress sends the SEO fields to your SEO plugin, and publishing to Shopify sets the article's search engine listing from the SEO title and meta description.
 
 ![The article editor, with the status badge, publish date, live URL, Export, Details and Comments in the toolbar, and the meta description, excerpt and featured image above the body](https://mintcdn.com/chatfeatured/6uBafkjCiCK9CA0J/images/articles/editor.webp?fit=max\&auto=format\&n=6uBafkjCiCK9CA0J\&q=85\&s=fe3a143cb7b44f1498afb2c983fa5161)
 
