@@ -64,7 +64,7 @@ To downgrade, the workspace has to fit Starter first: no Claude, Grok or Muse ad
 1. Go to **Settings** > **Billing** and click **Open billing portal**.
 2. Cancel your subscription in the Stripe billing portal.
 
-The plan stays active until the end of the period you've paid for, and the Billing page shows "Cancels on" with the date. You can resume from the billing portal before then. After that, the dashboard locks and your data stays in the workspace, so you can resubscribe from the Billing page and pick up where you left off.
+The plan stays active until the end of the period you've paid for, and the Billing page shows "Cancels on" with the date. Changed your mind? Click **Keep my plan** on the Billing page any time before then. If you cancel during the free trial, the plan won't start when the trial ends, and **Keep my plan** turns it back on with nothing charged until the trial ends. After that, the dashboard locks and your data stays in the workspace, so you can resubscribe from the Billing page and pick up where you left off.
 
 ## Payment method and invoices
 
