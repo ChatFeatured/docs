@@ -56,11 +56,13 @@ By default, ChatFeatured commits straight to your branch. Turn on **Publish via 
 
 With **Commit featured images** off, front matter points to the image where ChatFeatured hosts it. Turn it on and set an **Image Folder**, such as `static/blog/uploads`, to commit each featured image into your repository. Front matter then uses a site-relative path like `/blog/uploads/<slug>.jpg`.
 
+If your site wants images next to the posts, as Astro content collections do, set an Image Folder inside your Content Path, such as `src/content/blog/images`. Front matter then uses a path relative to the post, like `./images/<slug>.webp`, and the images in the article body are committed to the same folder and linked the same way.
+
 ### Front matter
 
-Once you're connected, the **Front matter** card lists the keys each post gets. Article fields without a key there use the defaults below. To match your theme, click **Add field**, type the key, and pick the article field under **Value comes from**. Rename a key in its box, or remove it with the trash icon. Changes save as you make them.
+Once you're connected, the **Front matter** card lists the keys each post gets. A new connection starts with the defaults below. To match your theme, click **Add field**, type the key, and pick the article field under **Value comes from**. Rename a key in its box, or remove it with the trash icon. A removed description, featured image, tags, keywords or author key is left out of the post, which is how you keep a key out of a schema that rejects ones it doesn't know. Changes save as you make them.
 
-When you first connect, ChatFeatured reads a few posts from your content folder and sets up a field for each key they use: the article field it matches, a value that's the same on every post, or a choice set per article. It also sets the **URL pattern** when your posts' paths end in their file names and you left it blank. The card says how many fields it set up, so check them before you publish. A choice only lists the values found in those posts, so add any others in its **Choices** box.
+When you first connect, ChatFeatured reads a few posts from your content folder and sets up a field for each key they use: the article field it matches, a value that's the same on every post, or a choice set per article. It also sets the **URL pattern** when your posts' paths end in their file names and you left it blank. With three or more posts to go on, it removes the description, featured image, tags, keywords and author keys that none of them use, and when their featured images share a folder in the repository it turns on **Commit featured images** with that folder. If the Content Path you entered has no posts and another folder named for posts (such as `src/content/blog`) does, it switches the Content Path to that folder. The card lists everything it changed, so check it before you publish. A choice only lists the values found in those posts, so add any others in its **Choices** box.
 
 To do this again later, for example after adding posts, click **Read from your posts**, untick anything you don't want, and click **Add**.
 

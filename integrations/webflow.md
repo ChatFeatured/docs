@@ -2,7 +2,7 @@
 
 > Publish ChatFeatured articles to a Webflow CMS collection as drafts, live items or on a schedule.
 
-The Webflow integration creates items in one CMS collection on your Webflow site. You'll find it under **Integrations → Webflow**. Connect it with a Webflow site API token, pick the collection, then publish each article from its page in ChatFeatured.
+The Webflow integration creates items in one CMS collection on your Webflow site. You'll find it under **Integrations → Webflow**. Connect it by approving the ChatFeatured app in Webflow or with a site API token, pick the collection, then publish each article from its page in ChatFeatured.
 
 ## Prepare your collection
 
@@ -36,18 +36,44 @@ If you add or remove fields in Webflow later, click **Sync fields from Webflow**
 
 ## Connect Webflow
 
+There are two ways to connect. Use the ChatFeatured app if **Integrations → Webflow** shows a **Connect Webflow** button, or if you're installing ChatFeatured from the Webflow Marketplace. Otherwise use a site API token.
+
+### With the ChatFeatured app
+
+**1. Start the connection**
+
+In ChatFeatured, open **Integrations → Webflow** and click **Connect Webflow**. If you installed ChatFeatured from the Webflow Marketplace instead, you start on Webflow's screen and skip to the next step.
+
+**2. Approve the app in Webflow**
+
+Webflow lists what the app can do: read your site and CMS data, and edit CMS data. Tick the sites ChatFeatured may publish to and click **Authorize App**. You need to be signed in to Webflow as someone who can authorize apps on that site.
+
+**3. Pick the site and collection**
+
+Back in ChatFeatured, choose the site under **Select Site**, then the collection under **Select CMS Collection**. If you started in Webflow and have more than one project, you're asked which project to connect first.
+
+**4. Map the required fields**
+
+Under **Map Fields**, check **Title Field**, **Slug Field** and **Body Field**, then click **Save & Connect**.
+
+Finish within an hour of approving the app. After that the approval expires and you start again.
+
+Clicking **Disconnect** also removes the app's access to your site in Webflow. If you remove the app in Webflow instead (under **Apps & Integrations** in your Webflow settings), the connection here turns inactive and you connect again to keep publishing.
+
+### With a site API token
+
 **1. Create a site API token in Webflow**
 
-In Webflow, open the site's settings, go to **Apps & integrations**, and scroll to **API access**. Click **Generate API token** and give it these scopes:
+In Webflow, open the site's settings, go to **Apps & Integrations**, and scroll to **API access**. Click **Generate API token**, give the token a name such as "ChatFeatured", and set two permissions, leaving the rest at **No access**:
 
-* Sites: read (`sites:read`)
-* CMS: read and write (`cms:read`, `cms:write`)
+* **CMS**: Read and write
+* **Sites**: Read-only
 
-Only site administrators can create tokens. Copy it; Webflow shows it only once.
+Click **Generate token** and copy it; Webflow shows it only once. Only site administrators can create tokens, and Webflow expires a token that goes unused for a year.
 
 **2. Test the token**
 
-In ChatFeatured, open **Integrations → Webflow**, paste the token into **Webflow API Token**, and click **Test Connection**.
+In ChatFeatured, open **Integrations → Webflow**, paste the token into **Webflow API Token**, and click **Test Connection**. If the page shows **Connect Webflow**, click **Use an API token instead** first.
 
 **3. Pick the site and collection**
 
@@ -83,6 +109,8 @@ Deleting an article in ChatFeatured doesn't touch the Webflow item.
 
 To change a published article, choose **Unpublish** from its menu in the Articles list, edit it, then publish again. The same Webflow item is updated.
 
+Tables go into your Rich text field as custom code embeds, since Webflow's rich text has no table of its own. They're styled with borders and a shaded header row, and on a narrow screen a wide table scrolls sideways. In Webflow's editor each table shows as a box saying "This embed will only appear on the published/exported site". You can edit the text around it there, but to change a table, edit it in ChatFeatured and publish again. If a table on your site has no borders, or shows in Webflow's editor as one line per cell, publish the article again to fix it.
+
 ChatFeatured doesn't send an SEO title. Bind your collection template's SEO title and meta description to Name and your meta description field in Webflow's page settings.
 
 ## Troubleshooting
@@ -97,9 +125,17 @@ The latest publishing error also shows on the Webflow integration page as "Last 
 >
 > Webflow rejected the item, and the message names the field. Often it's a required field ChatFeatured doesn't fill, such as a required excerpt on an article with no excerpt. Fix the field, then publish again.
 
+> [accordion] ChatFeatured no longer has access to this Webflow site
+>
+> The ChatFeatured app was removed from the site in Webflow, so its access ended. Open **Integrations → Webflow** and click **Connect Webflow** to approve it again. Your field settings are kept when you pick the same collection.
+
+> [accordion] Your Webflow authorization expired
+>
+> More than an hour passed between approving the app in Webflow and finishing setup. Click **Connect Webflow** and approve it again.
+
 > [accordion] The connection test fails
 >
-> Check that you copied the whole token, that it comes from the site you want to publish to, and that it has `sites:read`, `cms:read` and `cms:write`.
+> Check that you copied the whole token, that it comes from the site you want to publish to, and that its permissions give **CMS** Read and write and **Sites** Read-only.
 
 ## Related
 
