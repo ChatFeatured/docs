@@ -177,6 +177,7 @@ Anything that uses a plan allowance says so and reports what's left in its resul
 | `get_article` | Reads an article's outline, its whole body, or one section as Markdown. |
 | `edit_article` | Edits an article body: find and replace, inserts, or whole sections. |
 | `publish_article` | Publishes to a connected integration, schedules a publish date, or records a page you published yourself. |
+| `upload_image` | Adds an image file from the chat to your image library, for assistants that pass files to tools, such as ChatGPT. Attach the image and ask for it to be uploaded. |
 | `get_performance_reports` | Agencies: lists a workspace's performance reports, or reads one with its summary and data. |
 | `create_performance_report` | Agencies: builds a performance report for a client project over a date range. |
 | `update_performance_report` | Agencies: edits a report's summary, or chooses which sections the client sees. |
